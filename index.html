@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey You</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>This is me trying to say something important in a way that I understand best.</h1>
+    <div class="question">Will you be my girlfriend?</div>
+
+    <button onclick="respond('yes')">Yes ❤️</button>
+    <button onclick="respond('no')">No 😔</button>
+
+    <div id="response"></div>
+    <div class="signature">Made with love 💘</div>
+  </div>
+
+  <!-- Floating emojis -->
+  <div class="emoji" style="left: 15%; animation-delay: 1s;">🧸</div>
+  <div class="emoji" style="left: 50%; animation-delay: 2s;">💖</div>
+  <div class="emoji" style="left: 85%; animation-delay: 3s;">💐</div>
+
+  <!-- Subtle corner emojis -->
+  <div class="corner-emoji" style="top: 10px; left: 10px;">🧸</div>
+  <div class="corner-emoji" style="bottom: 10px; right: 10px;">💐</div>
+
+  <!-- Background music -->
+  <audio id="bg-music" src="your-music-file.mp3" loop></audio>
+
+  <!-- Love Letter Popup -->
+  <div id="love-letter" class="hidden">
+    <div class="letter-box">
+      <p>Dear you,</p>
+      <p>
+        I’ve thought about this for so long, and no words ever seem enough. But here it is, raw and real — I adore you. You make the world feel softer. 🥹💘
+      </p>
+      <p>Forever yours,</p>
+      <p><em>Yours Truly 😭</em></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

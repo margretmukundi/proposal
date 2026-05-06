@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+
+body {
+  font-family: 'Parisienne', cursive;
+  font-size: 1.2rem;
+  background: linear-gradient(to bottom right, #ff80ab, #ff4081);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  flex-direction: column;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+  color: #fff;
+}
+
+/* Main card */
+.container {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  max-width: 550px;
+  width: 90%;
+  margin: 1rem;
+  animation: fadeIn 1.5s ease;
+  z-index: 10;
+  border: 2px solid #ffcce5;
+  position: relative;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  font-size: 2rem;
+  color: #5a2b47;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Main question */
+.question {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #d81b60;
+  margin: 1.5rem 0;
+  text-shadow: 0 0 5px #ffb6c1, 0 0 10px #ffb6c1;
+}
+
+/* Buttons */
+button {
+  background-color: #ff69b4;
+  border: none;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 30px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: 'Parisienne', cursive;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+}
+
+button:hover {
+  background-color: #ff1493;
+  transform: scale(1.05);
+}
+
+/* Response text */
+#response {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+  color: #555;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+/* Signature */
+.signature {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+/* Floating emojis */
+.emoji {
+  position: absolute;
+  font-size: 2rem;
+  animation: floatEmoji 12s infinite ease-in-out;
+  opacity: 0.4;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Corner emojis */
+.corner-emoji {
+  position: absolute;
+  font-size: 3rem;
+  opacity: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Floating animation */
+@keyframes floatEmoji {
+  0% {
+    transform: translateY(100vh) scale(1);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Love letter pop-up */
+#love-letter {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  font-family: 'Parisienne', cursive;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  width: 85%;
+  max-width: 500px;
+  z-index: 99;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s ease;
+}
+
+#love-letter.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.letter-box p {
+  margin: 1rem 0;
+  color: #555;
+}
+
+/* 📱 MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+  .container {
+    padding: 2rem 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .question {
+    font-size: 2rem;
+  }
+
+  button {
+    font-size: 1.2rem;
+    padding: 0.6rem 1.2rem;
+  }
+
+  #response {
+    font-size: 1.3rem;
+  }
+
+  .emoji {
+    font-size: 1.5rem;
+  }
+
+  .corner-emoji {
+    font-size: 2rem;
+  }
+
+  #love-letter {
+    font-size: 1.3rem;
+    padding: 1.5rem;
+  }
+}
